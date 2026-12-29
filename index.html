@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050816"><meta name="description" content="J.A.R.V.I.S. personal assistant interface">
+<title>J.A.R.V.I.S. | Personal AI System</title><link rel="stylesheet" href="style.css">
+</head>
+<body><div class="shell">
+<header><div class="brand"><span class="orb"></span><div><h1>J.A.R.V.I.S.</h1><small>PERSONAL AI SYSTEM</small></div></div><div id="status" class="status">● WEB MODE</div></header>
+<main>
+<section class="hero"><p class="eyebrow">SYSTEM INTERFACE / 001</p><h2>Good day, Stuart.</h2><p class="muted">Your assistant interface is standing by.</p><div class="ring"><div class="ring-core">J</div></div><div class="metrics"><span>CORE <b>READY</b></span><span>MEMORY <b>BROWSER</b></span><span>MODE <b>WEB DEMO</b></span></div></section>
+<section class="panel"><div class="panel-head"><h3>Conversation</h3><button class="ghost" id="clear">Clear screen</button></div><div id="messages" class="messages"><div class="msg assistant">J.A.R.V.I.S. web interface initialized. Type a message to begin.</div></div><form id="chatForm"><input id="message" autocomplete="off" placeholder="Type your instruction..." maxlength="4000"><button class="send" type="submit">SEND</button></form><div class="tools"><button id="speak" class="ghost">● TAP TO SPEAK</button><button id="voice" class="ghost">VOICE: ON</button></div><p class="hint">Voice input depends on browser support and microphone permission. Typing is always available.</p></section>
+<section class="panel"><div class="panel-head"><h3>PC applications</h3><span class="tag">BROWSER RESTRICTION</span></div><p class="hint">A GitHub Pages website cannot directly launch Notepad, Calculator or Paint on your computer. That requires a separately installed desktop app.</p></section>
+<section class="panel"><div class="panel-head"><h3>Local memory</h3><span class="tag">SAVED IN THIS BROWSER</span></div><form id="noteForm"><input id="note" placeholder="Save a note for J.A.R.V.I.S." maxlength="500"><button class="send">SAVE</button></form><div id="notes" class="notes"></div></section>
+</main><footer>J.A.R.V.I.S. WEB EDITION • GITHUB PAGES STARTER</footer></div><script src="app.js"></script></body></html>
